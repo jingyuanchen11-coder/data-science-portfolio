@@ -1,6 +1,6 @@
 # Data Science Portfolio
 
-Maintained by **Jingyuanchen11-coder**
+Maintained by **CHEN JINGYUAN (MC649129)**
 
 ## Project at a glance
 
@@ -62,6 +62,40 @@ pricing system.
 - **Project status:** Completed
 - **Dataset:** Aggregated 1990 California census block-group data, with no
   directly identifying personal information
+
+## Coursework showcase
+
+### Assignment 01: Diabetes Risk Preliminary Proposal
+
+**Research question:** Are higher BMI, higher blood glucose, and less healthy
+lifestyle habits associated with a higher probability of diabetes among adult
+survey respondents?
+
+![BMI and fasting glucose among adult survey participants](assets/assignment01-diabetes-risk.png)
+
+This individual preliminary proposal plans an observational comparison across
+two public health datasets, with explicit warnings against causal or clinical
+claims.
+
+- [View Assignment 01 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-01-diabetes-proposal)
+- **Status:** Preliminary proposal and exploratory figure
+
+### Assignment 02: Diabetes Risk Indicators in Two U.S. Health Surveys
+
+**Research question:** How do BMI and fasting glucose differ across recorded
+diabetes-status groups, and are related lifestyle patterns consistent across
+two survey datasets?
+
+![BMI and fasting glucose distributions by diabetes status](assets/assignment02-diabetes-status.png)
+
+This revised group proposal compares 1,850 respondents with no diabetes, 48
+with borderline diabetes or prediabetes, and 19 with diabetes in the primary
+processed sample. The diabetes and borderline groups have higher median
+fasting glucose and BMI, but the groups are small and highly imbalanced.
+
+- [View Assignment 02 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-02-diabetes-proposal)
+- **Status:** Revised proposal with initial descriptive results
+- **Contributors:** CHEN JINGYUAN (MC649129), HE JIAXIN (MC651892)
 
 ## What I am improving next
 

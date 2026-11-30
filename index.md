@@ -2,6 +2,20 @@
 
 Maintained by **Jingyuanchen11-coder**
 
+## Project at a glance
+
+**Purpose:** Test which California block-group characteristics are associated
+with median house value and how well a simple regression model predicts unseen
+values.
+
+**Main finding:** Median income has the strongest positive relationship with
+house value in this dataset, and the baseline model reaches a test R-squared of
+0.651.
+
+**Key limitation:** The analysis is observational, and house values are capped
+at $500,001, so it cannot establish causation or reliably predict the most
+expensive areas.
+
 ## About me
 
 I am a data science and machine learning learner at the University of Macau. I

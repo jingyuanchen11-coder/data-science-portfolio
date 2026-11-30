@@ -1,23 +1,61 @@
-# 欢迎来到我的数据科学作品集 (Data Science Portfolio)
+# Data Science Portfolio
 
-## About Me
-大家好！我是一名热衷于数据科学与机器学习的学习者。我致力于通过数据清洗、探索性数据分析（EDA）以及建模预测，从复杂的数据中提取有价值的业务洞察。
+Maintained by **Jingyuanchen11-coder**
 
-## Technical Skills
-- **Programming Languages**: Python, SQL
-- **Data Analysis & Manipulation**: Pandas, NumPy
-- **Data Visualization**: Matplotlib, Seaborn
-- **Machine Learning**: Scikit-learn (Regression, Classification)
-- **Tools & Platforms**: Git, GitHub, Jupyter Notebook, GitHub Pages
+## About me
+
+I am a data science and machine learning learner at the University of Macau. I
+enjoy transforming raw data into clear, reproducible evidence through data
+cleaning, exploratory analysis, visualization, and baseline modelling. This
+portfolio documents both the results and the reasoning behind them.
+
+[View my GitHub profile](https://github.com/jingyuanchen11-coder)
+
+## Technical skills
+
+| Area | Tools and practices |
+|---|---|
+| Programming and analysis | Python, SQL, pandas, NumPy |
+| Visualization | Matplotlib, seaborn |
+| Modelling | Linear regression, exploratory analysis, holdout evaluation |
+| Reproducibility | Git, GitHub, Jupyter Notebook, virtual environments |
+| Communication | Research questions, explanatory charts, technical documentation |
+
+## Project showcase
+
+### California Housing Price Analysis
+
+**Research question:** Which block-group characteristics are most strongly
+associated with median California house values, and how effectively can a
+baseline regression model predict values for unseen block groups?
+
+![Median income and median house value](assets/income_vs_house_value.png)
+
+**Finding:** Median income had the strongest positive association with median
+house value among the numeric variables (Pearson r = 0.688). This is an
+observational association, not evidence that income alone causes higher house
+prices.
+
+![Model predictions compared with actual house values](assets/model_predictions.png)
+
+**Model result:** A multiple linear regression achieved a test R-squared of
+0.651, with a mean absolute error of about $49,333. Its error was substantially
+lower than a median-only baseline, but the $500,001 price cap and concentrated
+errors near that cap show that this is a baseline rather than a production
+pricing system.
+
+- [View the project code and full documentation](https://github.com/jingyuanchen11-coder/data-science-project)
+- **Project status:** Completed
+- **Dataset:** Aggregated 1990 California census block-group data, with no
+  directly identifying personal information
+
+## What I am improving next
+
+I plan to strengthen this project with feature selection, cross-validation,
+and a comparison against tree-based models. I also want to make the findings
+easier to scan and ask a classmate to verify that the project purpose, main
+result, and limitation are clear.
 
 ---
 
-## Projects Showcase
-
-### 1. California Housing Price Analysis & Prediction
-- **Research Question**: What are the key geographic and economic indicators driving median house values, and how effectively can a regression model predict housing prices?
-- **Status**: Completed
-- **Key Visualizations & Findings**:
-  - *Finding 1*: Median income showed the strongest positive correlation with median house values, acting as the most dominant predictor.
-  - *Finding 2*: Geographic coordinates and population proximity significantly impact pricing, reflecting strong coastal premiums.
-- **Project Repository**: [点击这里查看项目代码与完整说明](https://github.com/jingyuanchen11-coder/data-science-project)
+*Last updated: 30 November 2026*

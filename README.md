@@ -1,23 +1,27 @@
-# 欢迎来到我的数据科学作品集 (Data Science Portfolio)
+# Data Science Portfolio
 
-## About Me
-大家好！我是一名热衷于数据科学与机器学习的学习者。我致力于通过数据清洗、探索性数据分析（EDA）以及建模预测，从复杂的数据中提取有价值的业务洞察。
+This repository hosts my GitHub Pages data science portfolio.
 
-## Technical Skills
-- **Programming Languages**: Python, SQL
-- **Data Analysis & Manipulation**: Pandas, NumPy
-- **Data Visualization**: Matplotlib, Seaborn
-- **Machine Learning**: Scikit-learn (Regression, Classification)
-- **Tools & Platforms**: Git, GitHub, Jupyter Notebook, GitHub Pages
+**Live site:** <https://jingyuanchen11-coder.github.io/data-science-portfolio/>
 
----
+The website is built from `index.md` on the `main` branch. It presents:
 
-## Projects Showcase
+- a short introduction and technical-skills summary;
+- the California Housing research question and project status;
+- two explanatory visualizations and their main findings; and
+- links to the reproducible project repository.
 
-### 1. California Housing Price Analysis & Prediction
-- **Research Question**: What are the key geographic and economic indicators driving median house values, and how effectively can a regression model predict housing prices?
-- **Status**: Completed
-- **Key Visualizations & Findings**:
-  - *Finding 1*: Median income showed the strongest positive correlation with median house values, acting as the most dominant predictor.
-  - *Finding 2*: Geographic coordinates and population proximity significantly impact pricing, reflecting strong coastal premiums.
-- **Project Repository**: [点击这里查看项目代码与完整说明](https://github.com/jingyuanchen11-coder/data-science-project)
+## Repository contents
+
+```text
+.
+├── index.md
+├── README.md
+└── assets/
+    ├── income_vs_house_value.png
+    ├── model_predictions.png
+    └── ocean_proximity.png
+```
+
+For the full analysis, open
+<https://github.com/jingyuanchen11-coder/data-science-project>.

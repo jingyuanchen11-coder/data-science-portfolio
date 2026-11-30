@@ -32,5 +32,5 @@ For the full analysis, open
 
 ## Coursework links
 
-- [Assignment 01: Diabetes Risk Preliminary Proposal](https://github.com/jingyuanchen11-coder/cisc7204-assignment-01-diabetes-proposal)
-- [Assignment 02: Diabetes Risk Indicators in Two U.S. Health Surveys](https://github.com/jingyuanchen11-coder/cisc7204-assignment-02-diabetes-proposal)
+- [Assignment 01: Diabetes Risk Preliminary Proposal](https://github.com/jingyuanchen11-coder/cisc7204-assignment-01-showcase)
+- [Assignment 02: Diabetes Risk Indicators in Two U.S. Health Surveys](https://github.com/jingyuanchen11-coder/cisc7204-assignment-02-showcase)

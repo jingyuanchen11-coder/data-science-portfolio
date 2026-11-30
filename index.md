@@ -80,7 +80,7 @@ claims.
 The original preliminary figure has an inconsistent diabetes-status colour key
 and is included for proposal traceability, not as a final analytical result.
 
-- [View Assignment 01 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-01-diabetes-proposal)
+- [View Assignment 01 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-01-showcase)
 - **Status:** Preliminary proposal and exploratory figure
 
 ### Assignment 02: Diabetes Risk Indicators in Two U.S. Health Surveys
@@ -96,7 +96,7 @@ with borderline diabetes or prediabetes, and 19 with diabetes in the primary
 processed sample. The diabetes and borderline groups have higher median
 fasting glucose and BMI, but the groups are small and highly imbalanced.
 
-- [View Assignment 02 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-02-diabetes-proposal)
+- [View Assignment 02 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-02-showcase)
 - **Status:** Revised proposal with initial descriptive results
 - **Contributors:** CHEN JINGYUAN, HE JIAXIN
 

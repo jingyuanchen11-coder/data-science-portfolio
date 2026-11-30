@@ -1,6 +1,6 @@
-# Data Science Portfolio
+# CHEN JINGYUAN
 
-Maintained by **CHEN JINGYUAN (MC649129)**
+Data Science Portfolio | Student ID: MC649129
 
 ## Project at a glance
 
@@ -76,6 +76,9 @@ survey respondents?
 This individual preliminary proposal plans an observational comparison across
 two public health datasets, with explicit warnings against causal or clinical
 claims.
+
+The original preliminary figure has an inconsistent diabetes-status colour key
+and is included for proposal traceability, not as a final analytical result.
 
 - [View Assignment 01 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-01-diabetes-proposal)
 - **Status:** Preliminary proposal and exploratory figure

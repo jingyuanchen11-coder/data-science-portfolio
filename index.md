@@ -98,7 +98,7 @@ fasting glucose and BMI, but the groups are small and highly imbalanced.
 
 - [View Assignment 02 repository](https://github.com/jingyuanchen11-coder/cisc7204-assignment-02-diabetes-proposal)
 - **Status:** Revised proposal with initial descriptive results
-- **Contributors:** CHEN JINGYUAN (MC649129), HE JIAXIN (MC651892)
+- **Contributors:** CHEN JINGYUAN, HE JIAXIN
 
 ## What I am improving next
 

@@ -1,6 +1,6 @@
 # CHEN JINGYUAN
 
-Data Science Portfolio | Student ID: MC649129
+Data Science Portfolio
 
 ## Project at a glance
 
@@ -106,6 +106,8 @@ I plan to strengthen this project with feature selection, cross-validation,
 and a comparison against tree-based models. I also want to make the findings
 easier to scan and ask a classmate to verify that the project purpose, main
 result, and limitation are clear.
+
+[View the peer-review feedback and corresponding improvement commit](https://github.com/jingyuanchen11-coder/data-science-portfolio/blob/main/FEEDBACK.md)
 
 ---
 
